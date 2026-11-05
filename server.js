@@ -4,13 +4,11 @@
 // Configuration
 // ===========================================================================
 
-// The port the application listens on.
-const PORT = 3000;
+// The port the application listens on, from the environment.
+const PORT = process.env.PORT || 3000;
 
-// The URL used to connect to the PostgreSQL database. It has the shape
-// postgresql://USER:PASSWORD@HOST:PORT/DATABASE. Change the password to match
-// the one you set when you ran schema.sql.
-const DATABASE_URL = 'postgresql://guessit:change-me-now@localhost:5432/guessit';
+// The URL used to connect to the PostgreSQL database, from the environment.
+const DATABASE_URL = process.env.DATABASE_URL || 'postgresql://guessit@localhost:5432/guessit';
 
 // The colour used for the page's accent (buttons, title). Change it if you
 // like a different look.
